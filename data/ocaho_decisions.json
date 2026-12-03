@@ -186,7 +186,7 @@
     "decision_type": "OCAHO",
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
-    "scraped_date": "2026-12-02"
+    "scraped_date": "2026-12-03"
   },
   {
     "url": "https://www.justice.gov/eoir/media/1468386/dl?inline",
@@ -5945,7 +5945,7 @@
     "decision_type": "OCAHO",
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
-    "scraped_date": "2026-12-02"
+    "scraped_date": "2026-12-03"
   },
   {
     "url": "https://www.justice.gov/d9/2024-12/1625.pdf",
@@ -11668,7 +11668,7 @@
     "decision_type": "OCAHO",
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
-    "scraped_date": "2026-12-02"
+    "scraped_date": "2026-12-03"
   },
   {
     "url": "https://www.justice.gov/eoir/media/1412346/dl?inline",
@@ -15838,6 +15838,60 @@
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
     "scraped_date": "2026-10-17"
+  },
+  {
+    "url": "https://www.justice.gov/eoir/media/1475016/dl?inline",
+    "content_hash": "4ea05970c532da71fe986e9f69b4074f",
+    "case_name": "United States v. Zarco Hotels Incorporated",
+    "case_number": "2024A00015",
+    "decision_date": "11/04/2026",
+    "decision_date_iso": "2026-11-04",
+    "reference_number": "1518q",
+    "reference_base": 1518,
+    "reference_sub_letter": "q",
+    "is_sub_decision": true,
+    "is_caho_decision": true,
+    "pdf_url": "https://www.justice.gov/eoir/media/1475016/dl?inline",
+    "pdf_media_id": "1475016",
+    "full_text": "",
+    "text_word_count": 0,
+    "case_type_code": "A",
+    "case_type_description": "Employer Sanctions (I-9 Violations)",
+    "year_from_case_number": 2024,
+    "source_volume_name": "Looseleaf Volume 18",
+    "source_volume_url": "https://www.justice.gov/eoir/listing-volume-18-decisions",
+    "source_volume_number": 18,
+    "decision_type": "OCAHO",
+    "pdf_download_attempted": false,
+    "pdf_text_extracted": false,
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "url": "https://www.justice.gov/eoir/media/1475021/dl?inline",
+    "content_hash": "03fde84464b69150e35a5f1516664022",
+    "case_name": "United States v. Zarco Hotels Incorporated",
+    "case_number": "2024A00015",
+    "decision_date": "11/24/2026",
+    "decision_date_iso": "2026-11-24",
+    "reference_number": "1518r",
+    "reference_base": 1518,
+    "reference_sub_letter": "r",
+    "is_sub_decision": true,
+    "is_caho_decision": true,
+    "pdf_url": "https://www.justice.gov/eoir/media/1475021/dl?inline",
+    "pdf_media_id": "1475021",
+    "full_text": "",
+    "text_word_count": 0,
+    "case_type_code": "A",
+    "case_type_description": "Employer Sanctions (I-9 Violations)",
+    "year_from_case_number": 2024,
+    "source_volume_name": "Looseleaf Volume 18",
+    "source_volume_url": "https://www.justice.gov/eoir/listing-volume-18-decisions",
+    "source_volume_number": 18,
+    "decision_type": "OCAHO",
+    "pdf_download_attempted": false,
+    "pdf_text_extracted": false,
+    "scraped_date": "2026-12-03"
   },
   {
     "url": "https://www.justice.gov/d9/2024-01/1517.pdf",
