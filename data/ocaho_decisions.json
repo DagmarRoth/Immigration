@@ -186,7 +186,7 @@
     "decision_type": "OCAHO",
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
-    "scraped_date": "2026-12-11"
+    "scraped_date": "2026-12-12"
   },
   {
     "url": "https://www.justice.gov/eoir/media/1468386/dl?inline",
@@ -780,6 +780,33 @@
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
     "scraped_date": "2026-10-24"
+  },
+  {
+    "url": "https://www.justice.gov/eoir/media/1477031/dl?inline",
+    "content_hash": "f7a8dd5f5fb980877920af50137e82fb",
+    "case_name": "Christopher Lilles v. Micronesia Resort Inc.",
+    "case_number": "2025B00051",
+    "decision_date": "12/03/2026",
+    "decision_date_iso": "2026-12-03",
+    "reference_number": "1708c",
+    "reference_base": 1708,
+    "reference_sub_letter": "c",
+    "is_sub_decision": true,
+    "is_caho_decision": false,
+    "pdf_url": "https://www.justice.gov/eoir/media/1477031/dl?inline",
+    "pdf_media_id": "1477031",
+    "full_text": "",
+    "text_word_count": 0,
+    "case_type_code": "B",
+    "case_type_description": "Employee Discrimination (INA \u00a7 274B)",
+    "year_from_case_number": 2025,
+    "source_volume_name": "Looseleaf Volume 22",
+    "source_volume_url": "https://www.justice.gov/eoir/listing-volume-22-decisions",
+    "source_volume_number": 22,
+    "decision_type": "OCAHO",
+    "pdf_download_attempted": false,
+    "pdf_text_extracted": false,
+    "scraped_date": "2026-12-12"
   },
   {
     "url": "https://www.justice.gov/eoir/media/1443591/dl?inline",
@@ -1599,6 +1626,33 @@
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
     "scraped_date": "2026-06-09"
+  },
+  {
+    "url": "https://www.justice.gov/eoir/media/1477036/dl?inline",
+    "content_hash": "006d7609b1dbb617dff448bb9557f9be",
+    "case_name": "Elmira Martinez v. Information Systems & Networks Corporation",
+    "case_number": "2025B00056",
+    "decision_date": "12/03/2026",
+    "decision_date_iso": "2026-12-03",
+    "reference_number": "1693b",
+    "reference_base": 1693,
+    "reference_sub_letter": "b",
+    "is_sub_decision": true,
+    "is_caho_decision": false,
+    "pdf_url": "https://www.justice.gov/eoir/media/1477036/dl?inline",
+    "pdf_media_id": "1477036",
+    "full_text": "",
+    "text_word_count": 0,
+    "case_type_code": "B",
+    "case_type_description": "Employee Discrimination (INA \u00a7 274B)",
+    "year_from_case_number": 2025,
+    "source_volume_name": "Looseleaf Volume 22",
+    "source_volume_url": "https://www.justice.gov/eoir/listing-volume-22-decisions",
+    "source_volume_number": 22,
+    "decision_type": "OCAHO",
+    "pdf_download_attempted": false,
+    "pdf_text_extracted": false,
+    "scraped_date": "2026-12-12"
   },
   {
     "url": "https://www.justice.gov/eoir/media/1429371/dl?inline",
@@ -3757,6 +3811,33 @@
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
     "scraped_date": "2026-06-09"
+  },
+  {
+    "url": "https://www.justice.gov/eoir/media/1477021/dl?inline",
+    "content_hash": "804251ed94f7e934015fb6e75ee338e6",
+    "case_name": "United States v. Centennial Elevator Industries, Inc.",
+    "case_number": "2025A00015",
+    "decision_date": "12/1/2026",
+    "decision_date_iso": "2026-12-01",
+    "reference_number": "1655a",
+    "reference_base": 1655,
+    "reference_sub_letter": "a",
+    "is_sub_decision": true,
+    "is_caho_decision": false,
+    "pdf_url": "https://www.justice.gov/eoir/media/1477021/dl?inline",
+    "pdf_media_id": "1477021",
+    "full_text": "",
+    "text_word_count": 0,
+    "case_type_code": "A",
+    "case_type_description": "Employer Sanctions (I-9 Violations)",
+    "year_from_case_number": 2025,
+    "source_volume_name": "Looseleaf Volume 21",
+    "source_volume_url": "https://www.justice.gov/eoir/listing-volume-21-decisions",
+    "source_volume_number": 21,
+    "decision_type": "OCAHO",
+    "pdf_download_attempted": false,
+    "pdf_text_extracted": false,
+    "scraped_date": "2026-12-12"
   },
   {
     "url": "https://www.justice.gov/d9/2025-04/1654.pdf",
@@ -5945,7 +6026,7 @@
     "decision_type": "OCAHO",
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
-    "scraped_date": "2026-12-11"
+    "scraped_date": "2026-12-12"
   },
   {
     "url": "https://www.justice.gov/d9/2024-12/1625.pdf",
@@ -11695,7 +11776,7 @@
     "decision_type": "OCAHO",
     "pdf_download_attempted": false,
     "pdf_text_extracted": false,
-    "scraped_date": "2026-12-11"
+    "scraped_date": "2026-12-12"
   },
   {
     "url": "https://www.justice.gov/eoir/media/1412346/dl?inline",
