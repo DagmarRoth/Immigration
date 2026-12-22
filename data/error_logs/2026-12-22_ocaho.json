@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-22",
+  "errors": [
+    {
+      "volume": "Looseleaf Volume 22",
+      "url": "https://www.justice.gov/eoir/listing-volume-22-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-22-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-22-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 21",
+      "url": "https://www.justice.gov/eoir/listing-volume-21-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-21-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-21-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 20",
+      "url": "https://www.justice.gov/eoir/listing-volume-20-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-20-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-20-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 19",
+      "url": "https://www.justice.gov/eoir/listing-volume-19-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-19-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-19-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 18",
+      "url": "https://www.justice.gov/eoir/listing-volume-18-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-18-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-18-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 17",
+      "url": "https://www.justice.gov/eoir/listing-volume-17-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-17-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-17-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 16",
+      "url": "https://www.justice.gov/eoir/listing-volume-16-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-16-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-16-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 15",
+      "url": "https://www.justice.gov/eoir/listing-volume-15-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-15-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-15-decisions"
+      ]
+    },
+    {
+      "volume": "Looseleaf Volume 14",
+      "url": "https://www.justice.gov/eoir/listing-volume-14-decisions",
+      "error_type": "HTTPError",
+      "message": "401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-14-decisions",
+      "traceback": [
+        "  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status",
+        "    raise HTTPError(http_error_msg, response=self)",
+        "requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://www.justice.gov/eoir/listing-volume-14-decisions"
+      ]
+    }
+  ]
+}
