@@ -1,0 +1,662 @@
+{
+  "date": "2026-12-26",
+  "additions": [],
+  "deletions": [
+    {
+      "reference_number": "1720",
+      "case_name": "United States v. ACCO Engineered Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1452076/dl?inline"
+    },
+    {
+      "reference_number": "1719",
+      "case_name": "United States v. Min Buffet Inc., d/b/a Fuji Buffet and Grill",
+      "url": "https://www.justice.gov/eoir/media/1452071/dl?inline"
+    },
+    {
+      "reference_number": "1719a",
+      "case_name": "United States v. Min Buffet Inc., d/b/a Fuji Buffet and Grill",
+      "url": "https://www.justice.gov/eoir/media/1455656/dl?inline"
+    },
+    {
+      "reference_number": "1719b",
+      "case_name": "United States v. Min Buffet Inc., d/b/a Fuji Buffet and Grill",
+      "url": "https://www.justice.gov/eoir/media/1461026/dl?inline"
+    },
+    {
+      "reference_number": "1718",
+      "case_name": "United States v. Cloudera, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1451271/dl?inline"
+    },
+    {
+      "reference_number": "1718a",
+      "case_name": "United States v. Cloudera, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1455661/dl?inline"
+    },
+    {
+      "reference_number": "1716b",
+      "case_name": "United States v. Finest Vape and Smoke Shop Corp.",
+      "url": "https://www.justice.gov/eoir/media/1459876/dl?inline"
+    },
+    {
+      "reference_number": "1718c",
+      "case_name": "United States v. Cloudera, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1468386/dl?inline"
+    },
+    {
+      "reference_number": "1718d",
+      "case_name": "United States v. Cloudera, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1470721/dl?inline"
+    },
+    {
+      "reference_number": "1717",
+      "case_name": "United States v. Hookah Plus Tobacco World, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1449016/dl?inline"
+    },
+    {
+      "reference_number": "1717a",
+      "case_name": "United States v. Hookah Plus Tobacco World, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1457951/dl?inline"
+    },
+    {
+      "reference_number": "1716",
+      "case_name": "United States v. Finest Vape and Smoke Shop Corp.",
+      "url": "https://www.justice.gov/eoir/media/1449011/dl?inline"
+    },
+    {
+      "reference_number": "1716a",
+      "case_name": "United States v. Finest Vape and Smoke Shop Corp.",
+      "url": "https://www.justice.gov/eoir/media/1457946/dl?inline"
+    },
+    {
+      "reference_number": "1715",
+      "case_name": "United States v. Finest Vape Smoke Shop Two Corporation",
+      "url": "https://www.justice.gov/eoir/media/1449001/dl?inline"
+    },
+    {
+      "reference_number": "1715a",
+      "case_name": "United States v. Finest Vape Smoke Shop Two Corporation",
+      "url": "https://www.justice.gov/eoir/media/1457941/dl?inline"
+    },
+    {
+      "reference_number": "1714",
+      "case_name": "United States v. Finest Vapor Garnerville, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1448996/dl?inline"
+    },
+    {
+      "reference_number": "1714a",
+      "case_name": "United States v. Finest Vapor Garnerville, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1457931/dl?inline"
+    },
+    {
+      "reference_number": "1713",
+      "case_name": "United States v. Finest Vapor Airmont, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1448991/dl?inline"
+    },
+    {
+      "reference_number": "1713a",
+      "case_name": "United States v. Finest Vapor Airmont, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1457936/dl?inline"
+    },
+    {
+      "reference_number": "1712",
+      "case_name": "United States v. Integrated Turbomachinery, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1448986/dl?inline"
+    },
+    {
+      "reference_number": "1711",
+      "case_name": "United States v. Jorge Mata, LLC, d/b/a El Sombrero",
+      "url": "https://www.justice.gov/eoir/media/1445991/dl?inline"
+    },
+    {
+      "reference_number": "1711a",
+      "case_name": "United States v. Jorge Mata, LLC, d/b/a El Sombrero",
+      "url": "https://www.justice.gov/eoir/media/1453341/dl?inline"
+    },
+    {
+      "reference_number": "1710",
+      "case_name": "United States v. The Little Cottage Caregivers, LLC",
+      "url": "https://www.justice.gov/eoir/media/1445986/dl?inline"
+    },
+    {
+      "reference_number": "1710a",
+      "case_name": "United States v. The Little Cottage Caregivers, LLC",
+      "url": "https://www.justice.gov/eoir/media/1453326/dl?inline"
+    },
+    {
+      "reference_number": "1709",
+      "case_name": "Zaji Zajradhara v. Asia Pacific Holdings, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1445981/dl?inline"
+    },
+    {
+      "reference_number": "1708",
+      "case_name": "Christopher Lilles v. Micronesia Resort Inc.",
+      "url": "https://www.justice.gov/eoir/media/1444501/dl?inline"
+    },
+    {
+      "reference_number": "1708a",
+      "case_name": "Christopher Lilles v. Micronesia Resort Inc.",
+      "url": "https://www.justice.gov/eoir/media/1452066/dl?inline"
+    },
+    {
+      "reference_number": "1708b",
+      "case_name": "Christopher Lilles v. Micronesia Resort Inc.",
+      "url": "https://www.justice.gov/eoir/media/1468391/dl?inline"
+    },
+    {
+      "reference_number": "1708c",
+      "case_name": "Christopher Lilles v. Micronesia Resort Inc.",
+      "url": "https://www.justice.gov/eoir/media/1477031/dl?inline"
+    },
+    {
+      "reference_number": "1707",
+      "case_name": "United States v. Dundee Waterpark, LLC, d/b/a Splash Universe Waterpark Resort",
+      "url": "https://www.justice.gov/eoir/media/1443591/dl?inline"
+    },
+    {
+      "reference_number": "1706",
+      "case_name": "United States v. Summit Retailers, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1443581/dl?inline"
+    },
+    {
+      "reference_number": "1705",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1443586/dl?inline"
+    },
+    {
+      "reference_number": "1705a",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1452081/dl?inline"
+    },
+    {
+      "reference_number": "1705b",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1460281/dl?inline"
+    },
+    {
+      "reference_number": "1705c",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1461791/dl?inline"
+    },
+    {
+      "reference_number": "1705d",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1465621/dl?inline"
+    },
+    {
+      "reference_number": "1705e",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1466751/dl?inline"
+    },
+    {
+      "reference_number": "1705f",
+      "case_name": "Ravi Sharma v. Cisco Systems, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1472056/dl?inline"
+    },
+    {
+      "reference_number": "1704",
+      "case_name": "United States v. Cheetah Clean Holding Company, LLC",
+      "url": "https://www.justice.gov/eoir/media/1442781/dl?inline"
+    },
+    {
+      "reference_number": "1704a",
+      "case_name": "United States v. Cheetah Clean Holding Company, LLC",
+      "url": "https://www.justice.gov/eoir/media/1455651/dl?inline"
+    },
+    {
+      "reference_number": "1703",
+      "case_name": "Sinem Derman v. Bond Vet",
+      "url": "https://www.justice.gov/eoir/media/1442776/dl?inline"
+    },
+    {
+      "reference_number": "1703a",
+      "case_name": "Sinem Derman v. Bond Vet",
+      "url": "https://www.justice.gov/eoir/media/1453336/dl?inline"
+    },
+    {
+      "reference_number": "1702",
+      "case_name": "Michael Browne v. Instacart",
+      "url": "https://www.justice.gov/eoir/media/1442766/dl?inline"
+    },
+    {
+      "reference_number": "1702a",
+      "case_name": "Michael Browne v. Instacart",
+      "url": "https://www.justice.gov/eoir/media/1471546/dl?inline"
+    },
+    {
+      "reference_number": "1701",
+      "case_name": "Michael Browne v. DoorDash, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1442771/dl?inline"
+    },
+    {
+      "reference_number": "1701a",
+      "case_name": "Michael Browne v. DoorDash, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1460276/dl?inline"
+    },
+    {
+      "reference_number": "1701b",
+      "case_name": "Michael Browne v. DoorDash, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1470716/dl?inline"
+    },
+    {
+      "reference_number": "1700",
+      "case_name": "United States v. Gold Mountain, Inc., d/b/a Casa De Oro #4",
+      "url": "https://www.justice.gov/eoir/media/1439181/dl?inline"
+    },
+    {
+      "reference_number": "1700a",
+      "case_name": "United States v. Gold Mountain, Inc., d/b/a Casa De Oro #4",
+      "url": "https://www.justice.gov/eoir/media/1455646/dl?inline"
+    },
+    {
+      "reference_number": "1699",
+      "case_name": "United States v. Indian Twist, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1439176/dl?inline"
+    },
+    {
+      "reference_number": "1699a",
+      "case_name": "United States v. Indian Twist, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1445976/dl?inline"
+    },
+    {
+      "reference_number": "1698",
+      "case_name": "United States v. SHG, Inc., d/b/a Southern Hospitality Group",
+      "url": "https://www.justice.gov/eoir/media/1435646/dl?inline"
+    },
+    {
+      "reference_number": "1697",
+      "case_name": "United States v. Los Jarrones",
+      "url": "https://www.justice.gov/eoir/media/1434891/dl?inline"
+    },
+    {
+      "reference_number": "1696",
+      "case_name": "United States v. Industrial Construction and Engineering Co.",
+      "url": "https://www.justice.gov/eoir/media/1432961/dl?inline"
+    },
+    {
+      "reference_number": "1696a",
+      "case_name": "United States v. Industrial Construction and Engineering Co.",
+      "url": "https://www.justice.gov/eoir/media/1436541/dl?inline"
+    },
+    {
+      "reference_number": "1695",
+      "case_name": "United States v. Blancas Bemidji, Inc., d/b/a Mi Rancho",
+      "url": "https://www.justice.gov/eoir/media/1430336/dl?inline"
+    },
+    {
+      "reference_number": "1694",
+      "case_name": "United States v. Road Masters IG, LLC",
+      "url": "https://www.justice.gov/eoir/media/1430331/dl?inline"
+    },
+    {
+      "reference_number": "1694a",
+      "case_name": "United States v. Road Masters IG, LLC",
+      "url": "https://www.justice.gov/eoir/media/1432966/dl?inline"
+    },
+    {
+      "reference_number": "1693",
+      "case_name": "Elmira Martinez v. Information Systems & Networks Corporation",
+      "url": "https://www.justice.gov/eoir/media/1430326/dl?inline"
+    },
+    {
+      "reference_number": "1693a",
+      "case_name": "Elmira Martinez v. Information Systems & Networks Corporation",
+      "url": "https://www.justice.gov/eoir/media/1444496/dl?inline"
+    },
+    {
+      "reference_number": "1693b",
+      "case_name": "Elmira Martinez v. Information Systems & Networks Corporation",
+      "url": "https://www.justice.gov/eoir/media/1477036/dl?inline"
+    },
+    {
+      "reference_number": "1692",
+      "case_name": "United States v. Sai El Paso, LLC, d/b/a Days Inn",
+      "url": "https://www.justice.gov/eoir/media/1429371/dl?inline"
+    },
+    {
+      "reference_number": "1692a",
+      "case_name": "United States v. Sai El Paso, LLC, d/b/a Days Inn",
+      "url": "https://www.justice.gov/eoir/media/1432956/dl?inline"
+    },
+    {
+      "reference_number": "1691",
+      "case_name": "United States v. Songhai Construction, LLC",
+      "url": "https://www.justice.gov/eoir/media/1429366/dl?inline"
+    },
+    {
+      "reference_number": "1691a",
+      "case_name": "United States v. Songhai Construction, LLC",
+      "url": "https://www.justice.gov/eoir/media/1432951/dl?inline"
+    },
+    {
+      "reference_number": "1691b",
+      "case_name": "United States v. Songhai Construction, LLC",
+      "url": "https://www.justice.gov/eoir/media/1440946/dl?inline"
+    },
+    {
+      "reference_number": "1690",
+      "case_name": "United States v. La Troje Bar and Grill, LLC",
+      "url": "https://www.justice.gov/eoir/media/1429361/dl?inline"
+    },
+    {
+      "reference_number": "1690a",
+      "case_name": "United States v. La Troje Bar and Grill, LLC",
+      "url": "https://www.justice.gov/eoir/media/1430316/dl?inline"
+    },
+    {
+      "reference_number": "1690b",
+      "case_name": "United States v. La Troje Bar and Grill, LLC",
+      "url": "https://www.justice.gov/eoir/media/1432946/dl?inline"
+    },
+    {
+      "reference_number": "1690c",
+      "case_name": "United States v. La Troje Bar and Grill, LLC",
+      "url": "https://www.justice.gov/eoir/media/1432941/dl?inline"
+    },
+    {
+      "reference_number": "1689",
+      "case_name": "Michael Browne v. Walmart, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1429356/dl?inline"
+    },
+    {
+      "reference_number": "1689a",
+      "case_name": "Michael Browne v. Walmart, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1436536/dl?inline"
+    },
+    {
+      "reference_number": "1688",
+      "case_name": "Ashutosh Sharma v. Headstrong Services LLC",
+      "url": "https://www.justice.gov/eoir/media/1428331/dl?inline"
+    },
+    {
+      "reference_number": "1687",
+      "case_name": "United States v. American Eagle Stucco, LLC",
+      "url": "https://www.justice.gov/eoir/media/1428326/dl?inline"
+    },
+    {
+      "reference_number": "1687a",
+      "case_name": "United States v. American Eagle Stucco, LLC",
+      "url": "https://www.justice.gov/eoir/media/1431491/dl?inline"
+    },
+    {
+      "reference_number": "1686",
+      "case_name": "Mustafa Wahid v. Hengshuai Automotive, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1426106/dl?inline"
+    },
+    {
+      "reference_number": "1685",
+      "case_name": "United States v. JBK Management LLC",
+      "url": "https://www.justice.gov/eoir/media/1426101/dl?inline"
+    },
+    {
+      "reference_number": "1684",
+      "case_name": "United States v. Adibahon Jurayeva",
+      "url": "https://www.justice.gov/eoir/media/1423566/dl?inline"
+    },
+    {
+      "reference_number": "1684a",
+      "case_name": "United States v. Adibahon Jurayeva",
+      "url": "https://www.justice.gov/eoir/media/1436526/dl?inline"
+    },
+    {
+      "reference_number": "1683",
+      "case_name": "Michael Browne v. Uber Technologies Inc.",
+      "url": "https://www.justice.gov/eoir/media/1421866/dl?inline"
+    },
+    {
+      "reference_number": "1683a",
+      "case_name": "Michael Browne v. Uber Technologies Inc.",
+      "url": "https://www.justice.gov/eoir/media/1430321/dl?inline"
+    },
+    {
+      "reference_number": "1683b",
+      "case_name": "Michael Browne v. Uber Technologies Inc.",
+      "url": "https://www.justice.gov/eoir/media/1436521/dl?inline"
+    },
+    {
+      "reference_number": "1683c",
+      "case_name": "Michael Browne v. Uber Technologies Inc.",
+      "url": "https://www.justice.gov/eoir/media/1436531/dl?inline"
+    },
+    {
+      "reference_number": "1683d",
+      "case_name": "Michael Browne v. Uber Technologies Inc.",
+      "url": "https://www.justice.gov/eoir/media/1442226/dl?inline"
+    },
+    {
+      "reference_number": "1682",
+      "case_name": "Michael Browne v. Pinterest, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1421861/dl?inline"
+    },
+    {
+      "reference_number": "1682a",
+      "case_name": "Michael Browne v. Pinterest, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1431496/dl?inline"
+    },
+    {
+      "reference_number": "1681",
+      "case_name": "United States v. Talis Construction Corporation",
+      "url": "https://www.justice.gov/eoir/media/1419001/dl?inline"
+    },
+    {
+      "reference_number": "1680",
+      "case_name": "United States v. MPCI, Inc., d/b/a Mi Pueblito Caf\u00e9",
+      "url": "https://www.justice.gov/eoir/media/1415306/dl?inline"
+    },
+    {
+      "reference_number": "1680a",
+      "case_name": "United States v. MPCI, Inc., d/b/a Mi Pueblito Caf\u00e9",
+      "url": "https://www.justice.gov/eoir/media/1434896/dl?inline"
+    },
+    {
+      "reference_number": "1679",
+      "case_name": "United States v. Granuband Macon, LLC",
+      "url": "https://www.justice.gov/eoir/media/1415311/dl?inline"
+    },
+    {
+      "reference_number": "1679a",
+      "case_name": "United States v. Granuband Macon, LLC",
+      "url": "https://www.justice.gov/eoir/media/1418996/dl?inline"
+    },
+    {
+      "reference_number": "1678",
+      "case_name": "United States v. Alcocer, LLC",
+      "url": "https://www.justice.gov/eoir/media/1411691/dl?inline"
+    },
+    {
+      "reference_number": "1678a",
+      "case_name": "United States v. Alcocer, LLC",
+      "url": "https://www.justice.gov/eoir/media/1413036/dl?inline"
+    },
+    {
+      "reference_number": "1677",
+      "case_name": "Mikhail Nazarenko v. Meta Platforms, Inc., TaskUs, Inc., TaskUs Greece",
+      "url": "https://www.justice.gov/eoir/media/1410366/dl?inline"
+    },
+    {
+      "reference_number": "1677a",
+      "case_name": "Mikhail Nazarenko v. Meta Platforms, Inc., TaskUs, Inc., TaskUs Greece",
+      "url": "https://www.justice.gov/eoir/media/1415321/dl?inline"
+    },
+    {
+      "reference_number": "1676",
+      "case_name": "Maria Benabides v. MP West, LLC",
+      "url": "https://www.justice.gov/eoir/media/1410356/dl?inline"
+    },
+    {
+      "reference_number": "1676a",
+      "case_name": "Maria Benabides v. MP West, LLC",
+      "url": "https://www.justice.gov/eoir/media/1412401/dl?inline"
+    },
+    {
+      "reference_number": "1676b",
+      "case_name": "Maria Benabides v. MP West, LLC",
+      "url": "https://www.justice.gov/eoir/media/1423571/dl?inline"
+    },
+    {
+      "reference_number": "1676c",
+      "case_name": "Maria Benabides v. MP West, LLC",
+      "url": "https://www.justice.gov/eoir/media/1428321/dl?inline"
+    },
+    {
+      "reference_number": "1675",
+      "case_name": "Damilola Obembe v. Droisys, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1409801/dl?inline"
+    },
+    {
+      "reference_number": "1675a",
+      "case_name": "Damilola Obembe v. Droisys, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1410341/dl?inline"
+    },
+    {
+      "reference_number": "1675b",
+      "case_name": "Damilola Obembe v. Droisys, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1412411/dl?inline"
+    },
+    {
+      "reference_number": "1675c",
+      "case_name": "Damilola Obembe v. Droisys, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1412416/dl?inline"
+    },
+    {
+      "reference_number": "1675d",
+      "case_name": "Damilola Obembe v. Droisys, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1413026/dl?inline"
+    },
+    {
+      "reference_number": "1674",
+      "case_name": "United States v. Super Good Movers, LLC",
+      "url": "https://www.justice.gov/eoir/media/1409796/dl?inline"
+    },
+    {
+      "reference_number": "1674a",
+      "case_name": "United States v. Super Good Movers, LLC",
+      "url": "https://www.justice.gov/eoir/media/1413031/dl?inline"
+    },
+    {
+      "reference_number": "1673",
+      "case_name": "United States v. Bella Vista Custom Homes, Inc.",
+      "url": "https://www.justice.gov/eoir/media/1409791/dl?inline"
+    },
+    {
+      "reference_number": "1672",
+      "case_name": "Elisa Mataya Bandi v. Staff Up, LLC",
+      "url": "https://www.justice.gov/eoir/media/1409366/dl?inline"
+    },
+    {
+      "reference_number": "1672a",
+      "case_name": "Elisa Mataya Bandi v. Staff Up, LLC",
+      "url": "https://www.justice.gov/eoir/media/1411686/dl?inline"
+    },
+    {
+      "reference_number": "1671",
+      "case_name": "United States v. Mustafa Fadhil Abbas Al Bayatti",
+      "url": "https://www.justice.gov/eoir/media/1409356/dl?inline"
+    },
+    {
+      "reference_number": "1671a",
+      "case_name": "United States v. Mustafa Fadhil Abbas Al Bayatti",
+      "url": "https://www.justice.gov/eoir/media/1412406/dl?inline"
+    },
+    {
+      "reference_number": "1671b",
+      "case_name": "United States v. Mustafa Fadhil Abbas Al Bayatti",
+      "url": "https://www.justice.gov/eoir/media/1415316/dl?inline"
+    }
+  ],
+  "modifications": [
+    {
+      "reference_number": "1626a",
+      "case_name": "In re Investigation of Sail Internet, Corp.",
+      "url": "https://www.justice.gov/d9/2025-03/1624b.pdf",
+      "changes": {
+        "case_name": {
+          "from": "United States v. Chelmont Auto Center, LLC",
+          "to": "In re Investigation of Sail Internet, Corp."
+        },
+        "case_number": {
+          "from": "2024A00129",
+          "to": "2025S00013"
+        },
+        "decision_date": {
+          "from": "02/10/2025",
+          "to": "01/08/2025"
+        },
+        "decision_date_iso": {
+          "from": null,
+          "to": "2025-01-08"
+        },
+        "reference_number": {
+          "from": "1624b",
+          "to": "1626a"
+        },
+        "reference_base": {
+          "from": 1624,
+          "to": 1626
+        },
+        "reference_sub_letter": {
+          "from": "b",
+          "to": "a"
+        },
+        "case_type_code": {
+          "from": "A",
+          "to": null
+        },
+        "case_type_description": {
+          "from": "Employer Sanctions (I-9 Violations)",
+          "to": "Unknown"
+        },
+        "year_from_case_number": {
+          "from": 2024,
+          "to": null
+        }
+      }
+    },
+    {
+      "reference_number": "1554g",
+      "case_name": "Zaji Zajradhara v. Jin Joo Corporation",
+      "url": "https://www.justice.gov/eoir/media/1409751/dl?inline",
+      "changes": {
+        "case_name": {
+          "from": "Zaji Obatala Zajradhara v. Blossom Corporation",
+          "to": "Zaji Zajradhara v. Jin Joo Corporation"
+        },
+        "case_number": {
+          "from": "2024B00020",
+          "to": "2024B00013"
+        },
+        "decision_date": {
+          "from": "07/09/2025",
+          "to": "07/08/2025"
+        },
+        "decision_date_iso": {
+          "from": "2025-07-09",
+          "to": "2025-07-08"
+        },
+        "reference_number": {
+          "from": "1523e",
+          "to": "1554g"
+        },
+        "reference_base": {
+          "from": 1523,
+          "to": 1554
+        },
+        "reference_sub_letter": {
+          "from": "e",
+          "to": "g"
+        },
+        "source_volume_name": {
+          "from": "Looseleaf Volume 18",
+          "to": "Looseleaf Volume 19"
+        },
+        "source_volume_url": {
+          "from": "https://www.justice.gov/eoir/listing-volume-18-decisions",
+          "to": "https://www.justice.gov/eoir/listing-volume-19-decisions"
+        },
+        "source_volume_number": {
+          "from": 18,
+          "to": 19
+        }
+      }
+    }
+  ]
+}
